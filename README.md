@@ -741,3 +741,11 @@ By using Figbot-Online, you acknowledge and accept all risks involved in algorit
 [⬆ back to top](#figbot-online-democratic-ai-trading-system)
 
 </div>
+
+
+<!-- BEGIN PROJECT EFFICIENCY V3 -->
+## AI execution protocol
+Before work, inspect current code, applicable agent instructions, branch, open PRs and authorized shared task log. Claim a unique task ID; avoid duplicate work. Define measurable acceptance criteria, baseline, scope, cost ceiling and rollback. Discover relevant authorized tools; never assume access. Record checkpoints with commit, files, tests, evidence, remaining criteria, exact sanitized errors and next action. Distinguish planned, created, tested, deployed and verified; only verified acceptance closes a task. On failure try a materially different authorized alternative, complete independent work and request the smallest missing permission. Preserve secrets and existing safeguards. No live trading, deployment, paid resources or destructive changes without appropriate authorization. Report verified results, blockers and assumptions; update the task registry and learn from failed experiments. Never count paper gains or pending payouts as realized profit.
+## Ensemble prediction research
+Verify implemented models rather than assuming README claims are operational. Inventory model inputs, forecast horizons, training windows, missing data, calibration and vote weighting. Compare each model and ensemble against simple baselines using chronological splits, purged overlapping labels and held-out data. Measure net returns after friction, calibration, diversity, turnover, drawdown and capture-vs-perfect on matched venue-constrained windows. Prevent future leakage and correlated-vote double counting. Record model/data versions and ablation results; port only independently validated improvements to the canonical trading project. No live orders or competing deployment.
+<!-- END PROJECT EFFICIENCY V3 -->
